@@ -1,0 +1,37 @@
+body{
+    display: flex;
+    flex-direction:row-reverse;
+    gap: 5px;
+    text-align: center;
+}
+.card{
+   border: 5px solid black;
+   width: 400px;
+   height: 200px;
+   background-color: rgba(121, 145, 151, 0.295);
+   color: rgb(17, 17, 17);
+   margin-left: 10px;
+   padding: 30px;;
+ 
+}
+
+.subscription{border: 5px solid black;
+   width: 400px;
+   height: 200px;
+   background-color: black;
+   color: white;
+   margin-left: 1px;
+   padding: 100px;
+ 
+}
+button{
+    background-color: rgb(133, 5, 5);
+    color: white;
+    padding: 10px;
+    margin: 15px;
+    box-shadow: 1px 1px 1px black;
+    cursor: pointer;
+}
+button:hover{
+    color: rgb(245, 5, 5);
+}
